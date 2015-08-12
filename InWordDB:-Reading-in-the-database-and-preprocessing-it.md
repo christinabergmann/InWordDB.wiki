@@ -1,6 +1,6 @@
-This document provides a guide to reading in and preprocessing the raw Community-Augmented Meta-Analysis InWordDB, which addresses infants' ability to segment words from continuous, native speech. For details, see the companion website at [<http://inworddb.acristia.org>](http://inworddb.acristia.org).
+This document provides a guide to reading in and preprocessing the raw Community-Augmented Meta-Analysis InWordDB, which addresses infants' ability to segment words from continuous, native speech. For details, see the companion website at [<inworddb.acristia.org>](http://inworddb.acristia.org).
 
-All analyses are done in [<https://www.r-project.org>](R) using [<https://www.rstudio.com<](RStudio). For an introduction, see [<https://www.openintro.org/stat/labs.php?stat_lab_software=R>](OpenIntro.org).
+All analyses are done in [<R>](https://www.r-project.org) using [<RStudio>](https://www.rstudio.com). For an introduction, see [<OpenIntro.org>](https://www.openintro.org/stat/labs.php?stat_lab_software=R).
 
 Step 1: Read in the raw database
 --------------------------------
